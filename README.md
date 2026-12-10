@@ -104,7 +104,7 @@ adb shell am force-stop com.dtdream.publictransit
 ## 反馈
 
 - 提 issue 请附：目标 App 版本号、Android 版本、模块版本、面板里「复制诊断信息」的内容。
-- 源码暂未公开，需要看实现细节或想加适配，直接在本仓库提 issue。
+- 源码与构建脚本：<https://github.com/winmerdx/hzpt-ridecode>
 
 ## 免责声明
 
